@@ -1,0 +1,6 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "brand-building",
+  "version": "1.0.0",
+  "description": "End-to-end brand building: strategy, identity systems, touchpoints, production handover, rollout, and governance."
+}
